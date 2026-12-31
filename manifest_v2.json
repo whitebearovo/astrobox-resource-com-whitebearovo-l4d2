@@ -1,0 +1,67 @@
+{
+  "item": {
+    "id": "com.whitebearovo.l4d2",
+    "restype": "quick_app",
+    "name": "L4D2",
+    "description": "《L4D2 · 死亡手环》是一款基于 KernSDK 打造的小米手环真 3D 第一人称丧尸生存射击游戏，在方寸腕屏上还原《求生之路 2》的末世突围体验。\n\n游戏包含燃烧酒店、迷雾街道、商场救援三大 24×24 加长多区域章节与中途检查点，穿行迷雾走廊与街道，最终迎战 Tank 杀出安全屋。内置手枪、UZI、泵喷、连喷、M16、AK47、贯穿狙击枪与消防斧共 8 把经典武器，配合燃烧瓶、急救包及可射爆油桶，直面 Boomer、Hunter、Smoker、Tank 等经典特感与动态尸潮。\n\n支持 4 档难度调节（怪物数量与强度逐级攀升），可纯单人挑战或按需开启 3 名 3D 建模 AI 队友并肩作战；提供横屏双指移动瞄准、甩手推击、自动开火开关、完整进度存档续玩，适配小米手环 9 Pro / 10 / 10 Pro / 11（需先启用 Kern 内核）。",
+    "preview": [
+      "media/螢幕擷取畫面 2026-12-31 201005.png",
+      "media/螢幕擷取畫面 2026-12-31 201034.png",
+      "media/螢幕擷取畫面 2026-12-31 201307.png",
+      "media/螢幕擷取畫面 2026-12-31 202518.png",
+      "media/螢幕擷取畫面 2026-12-31 202538.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/l4d2.webp",
+    "author": [
+      {
+        "name": "mahirusaikou",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "0.1.0",
+      "file_name": "downloads/com.whitebearovo.l4d2.release.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "0.1.0",
+      "file_name": "downloads/com.whitebearovo.l4d2.release.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "0.1.0",
+      "file_name": "downloads/com.whitebearovo.l4d2.release.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "0.1.0",
+      "file_name": "downloads/com.whitebearovo.l4d2.release.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "0.1.0",
+      "file_name": "downloads/com.whitebearovo.l4d2.release.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "0.1.0",
+      "file_name": "downloads/com.whitebearovo.l4d2.release.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "kern"
+        }
+      ]
+    }
+  }
+}
